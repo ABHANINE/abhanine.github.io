@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
-<url><loc>https://abhanine.github.io/</loc><lastmod>2026-12-10</lastmod><xhtml:link rel="alternate" hreflang="fr" href="https://abhanine.github.io/"/><xhtml:link rel="alternate" hreflang="en" href="https://abhanine.github.io/en/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://abhanine.github.io/"/></url>
-<url><loc>https://abhanine.github.io/en/</loc><lastmod>2026-12-10</lastmod><xhtml:link rel="alternate" hreflang="fr" href="https://abhanine.github.io/"/><xhtml:link rel="alternate" hreflang="en" href="https://abhanine.github.io/en/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://abhanine.github.io/"/></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+<url><loc>https://abhanine.github.io/</loc><lastmod>2026-12-10</lastmod><xhtml:link rel="alternate" hreflang="fr" href="https://abhanine.github.io/"/><xhtml:link rel="alternate" hreflang="en" href="https://abhanine.github.io/en/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://abhanine.github.io/"/><image:image><image:loc>https://abhanine.github.io/img/photo-600.webp</image:loc></image:image></url>
+<url><loc>https://abhanine.github.io/en/</loc><lastmod>2026-12-10</lastmod><xhtml:link rel="alternate" hreflang="fr" href="https://abhanine.github.io/"/><xhtml:link rel="alternate" hreflang="en" href="https://abhanine.github.io/en/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://abhanine.github.io/"/><image:image><image:loc>https://abhanine.github.io/img/photo-600.webp</image:loc></image:image></url>
 <url><loc>https://abhanine.github.io/publications/</loc><lastmod>2026-12-10</lastmod><xhtml:link rel="alternate" hreflang="fr" href="https://abhanine.github.io/publications/"/><xhtml:link rel="alternate" hreflang="en" href="https://abhanine.github.io/en/publications/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://abhanine.github.io/publications/"/></url>
 <url><loc>https://abhanine.github.io/en/publications/</loc><lastmod>2026-12-10</lastmod><xhtml:link rel="alternate" hreflang="fr" href="https://abhanine.github.io/publications/"/><xhtml:link rel="alternate" hreflang="en" href="https://abhanine.github.io/en/publications/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://abhanine.github.io/publications/"/></url>
 <url><loc>https://abhanine.github.io/enseignement/</loc><lastmod>2026-12-10</lastmod><xhtml:link rel="alternate" hreflang="fr" href="https://abhanine.github.io/enseignement/"/><xhtml:link rel="alternate" hreflang="en" href="https://abhanine.github.io/en/teaching/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://abhanine.github.io/enseignement/"/></url>
@@ -18,4 +18,11 @@
 <url><loc>https://abhanine.github.io/enseignement/espaces-de-hardy/</loc><lastmod>2026-12-10</lastmod></url>
 <url><loc>https://abhanine.github.io/enseignement/controle-optimal/</loc><lastmod>2026-12-10</lastmod></url>
 <url><loc>https://abhanine.github.io/enseignement/processus-de-levy/</loc><lastmod>2026-12-10</lastmod></url>
+<url><loc>https://abhanine.github.io/pdf/hanine-analyse-complexe-master.pdf</loc><lastmod>2026-12-10</lastmod></url>
+<url><loc>https://abhanine.github.io/pdf/hanine-applications-differentiables-diapositives.pdf</loc><lastmod>2026-12-10</lastmod></url>
+<url><loc>https://abhanine.github.io/pdf/hanine-calcul-differentiel-licence-mi-s5.pdf</loc><lastmod>2026-12-10</lastmod></url>
+<url><loc>https://abhanine.github.io/pdf/hanine-controlabilite-controle-optimal-diapositives.pdf</loc><lastmod>2026-12-10</lastmod></url>
+<url><loc>https://abhanine.github.io/pdf/hanine-cv.pdf</loc><lastmod>2026-12-10</lastmod></url>
+<url><loc>https://abhanine.github.io/pdf/hanine-espaces-de-hardy-master.pdf</loc><lastmod>2026-12-10</lastmod></url>
+<url><loc>https://abhanine.github.io/pdf/hanine-processus-levy-alpha-stables-doctorat.pdf</loc><lastmod>2026-12-10</lastmod></url>
 </urlset>
