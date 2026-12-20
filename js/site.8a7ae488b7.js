@@ -32,7 +32,15 @@
     : "Ce site utilise Google Analytics pour compter les visites de façon anonyme. Acceptez-vous les cookies de mesure d'audience ?")
     + '</p><button type="button" class="yes">' + (en ? 'Accept' : 'Accepter')
     + '</button><button type="button" class="no">' + (en ? 'Decline' : 'Refuser') + '</button>';
-  box.querySelector('.yes').addEventListener('click', function () { save('yes'); box.remove(); loadGA(); });
-  box.querySelector('.no').addEventListener('click', function () { save('no'); box.remove(); });
+  box.querySelector('.yes').addEventListener('click', function () { save('yes'); box.remove(); pad(false); loadGA(); });
+  box.querySelector('.no').addEventListener('click', function () { save('no'); box.remove(); pad(false); });
   document.body.appendChild(box);
+  // Le bandeau est fixé en bas de l'écran : on réserve sa hauteur pour qu'il ne masque
+  // ni le bas de la page ni l'élément qui reçoit le focus clavier (WCAG 2.2, critère 2.4.11).
+  function pad(on) {
+    var h = on ? (box.offsetHeight + 16) + 'px' : '';
+    document.body.style.paddingBottom = h;
+    document.documentElement.style.scrollPaddingBottom = h;
+  }
+  pad(true);
 })();
