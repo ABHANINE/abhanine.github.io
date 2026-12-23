@@ -20,6 +20,26 @@
   }
   function save(v) { try { localStorage.setItem(KEY, v); } catch (e) {} }
 
+  // Le visiteur peut revenir sur son choix à tout moment : bouton ajouté au pied de page.
+  var list = document.querySelector('.site-footer ul');
+  if (list && choice) {
+    var item = document.createElement('li');
+    var again = document.createElement('button');
+    again.type = 'button';
+    again.textContent = en ? 'Cookie settings' : 'Gérer les cookies';
+    again.addEventListener('click', function () {
+      try { localStorage.removeItem(KEY); } catch (e) {}
+      document.cookie.split(';').forEach(function (c) {
+        var n = c.split('=')[0].trim();
+        if (n.indexOf('_ga') === 0) document.cookie = n + '=; Max-Age=0; path=/; domain=' + location.hostname;
+        if (n.indexOf('_ga') === 0) document.cookie = n + '=; Max-Age=0; path=/';
+      });
+      location.reload();
+    });
+    item.appendChild(again);
+    list.appendChild(item);
+  }
+
   if (choice === 'yes') { (window.requestIdleCallback || setTimeout)(loadGA); return; }
   if (choice === 'no') return;
 
@@ -28,8 +48,8 @@
   box.setAttribute('role', 'region');
   box.setAttribute('aria-label', en ? 'Audience measurement' : "Mesure d'audience");
   box.innerHTML = '<p>' + (en
-    ? 'This site uses Google Analytics to count visits anonymously. Do you accept analytics cookies?'
-    : "Ce site utilise Google Analytics pour compter les visites de façon anonyme. Acceptez-vous les cookies de mesure d'audience ?")
+    ? 'This site uses Google Analytics to measure visits. Do you accept analytics cookies?'
+    : "Ce site utilise Google Analytics pour mesurer sa fréquentation. Acceptez-vous les cookies de mesure d'audience\u00a0?")
     + '</p><button type="button" class="yes">' + (en ? 'Accept' : 'Accepter')
     + '</button><button type="button" class="no">' + (en ? 'Decline' : 'Refuser') + '</button>';
   box.querySelector('.yes').addEventListener('click', function () { save('yes'); box.remove(); pad(false); loadGA(); });
