@@ -18,3 +18,10 @@ math{font-size:1.12em}
 @media (prefers-color-scheme:dark){.consent button{color:#0f1420}}
 /* L'en-tête collant (écrans larges) ne masque plus l'élément qui reçoit le focus clavier */
 @media (min-width:721px){html{scroll-padding-top:6rem}}
+
+/* Une adresse longue ne dépasse plus la largeur de l'écran sur mobile (WCAG 1.4.10) */
+main{overflow-wrap:break-word}
+.nw{white-space:nowrap}
+/* Le bouton de langue reste sur la même ligne que le menu sur les écrans moyens */
+@media (min-width:1021px) and (max-width:1180px){.site-header .wrap{column-gap:.9rem}.nav a{padding:.4rem .45rem;font-size:.93rem}}
+.slide{margin:1.4rem 0}.slide img{border:1px solid var(--line);border-radius:10px;background:#fff;width:100%}.slide figcaption{font-size:.9rem;color:var(--muted);margin-top:.5rem}

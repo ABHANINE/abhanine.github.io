@@ -44,3 +44,25 @@
   }
   pad(true);
 })();
+
+/* Une formule plus large que l'écran défile : on la rend accessible au clavier (WCAG 2.1.1),
+   seulement lorsqu'elle déborde, pour ne pas ajouter d'arrêts de tabulation inutiles. */
+(function () {
+  var eqs = document.querySelectorAll('.eq');
+  if (!eqs.length) return;
+  var label = document.documentElement.lang === 'en' ? 'Formula (scrollable)' : 'Formule (défilement horizontal)';
+  function update() {
+    eqs.forEach(function (el) {
+      if (el.scrollWidth > el.clientWidth) {
+        el.setAttribute('tabindex', '0');
+        el.setAttribute('role', 'group');
+        el.setAttribute('aria-label', label);
+      } else {
+        ['tabindex', 'role', 'aria-label'].forEach(function (a) { el.removeAttribute(a); });
+      }
+    });
+  }
+  update();
+  window.addEventListener('load', update);
+  window.addEventListener('resize', update);
+})();
