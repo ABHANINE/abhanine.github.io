@@ -1,0 +1,4 @@
+LM Math Site (lm-math-site.*.woff2)
+Sous-ensemble renomme et converti en WOFF2 de Latin Modern Math 1.959,
+(c) B. Jackowski, P. Strzelczyk, P. Pianowski (GUST e-foundry).
+Licence : GUST Font License, http://www.gust.org.pl/fonts/licenses/GUST-FONT-LICENSE.txt

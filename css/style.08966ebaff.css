@@ -6,7 +6,10 @@ pre.bib code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;wh
 .paper .page-head p{margin:.35rem 0}
 .cards{margin-top:1.4rem}
 .eq{overflow-x:auto;overflow-y:hidden;margin:.6rem 0 1rem;padding:.3rem 0}
-math{font-size:1.12em}
+/* Police mathématique du site : sur un appareil sans police mathématique, la racine ne couvrait que le numérateur
+   d'une fraction. Elle n'est téléchargée que sur les pages qui contiennent des formules. */
+@font-face{font-family:"LM Math Site";src:url("/fonts/lm-math-site.4d9d059214.woff2") format("woff2");font-display:swap}
+math{font-family:"LM Math Site","Latin Modern Math","Cambria Math",math;font-size:1.12em}
 @media (max-width:600px){.eq math{font-size:.84em}}
 .prose h2{margin-top:2.8rem}
 .prose .ref{color:var(--muted);font-size:.95rem;border-left:3px solid var(--line);padding-left:.9rem;margin:.4rem 0 1.2rem}
