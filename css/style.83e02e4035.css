@@ -55,3 +55,5 @@ main{overflow-wrap:break-word}
 .hero figure{grid-column:2;grid-row:1/span 3;order:0}
 }
 @media (max-width:600px){.hero{row-gap:0}}
+/* En-tête sur deux lignes : il défile avec la page au lieu de masquer le haut de l'écran */
+@media (max-width:1060px){.site-header{position:static}html{scroll-padding-top:1.5rem}main section[aria-labelledby],h2[id],h3[id]{scroll-margin-top:1.5rem}}
