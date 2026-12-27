@@ -60,3 +60,4 @@ main{overflow-wrap:break-word}
 @media (max-width:600px){.hero{row-gap:0}}
 /* En-tête sur deux lignes : il défile avec la page au lieu de masquer le haut de l'écran */
 @media (max-width:1060px){.site-header{position:static}html{scroll-padding-top:1.5rem}main section[aria-labelledby],h2[id],h3[id]{scroll-margin-top:1.5rem}}
+@media (min-width:1061px){.site-header .wrap{column-gap:.75rem}.nav{column-gap:0}.nav a{padding:.4rem .36rem;font-size:.91rem}}
